@@ -1,24 +1,23 @@
 {
-  "name": "luciabot",
-  "version": "2.0.13",
-  "description": "LuciaLatte, personal assistant on Discord",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js",
-    "clear": "node delete-commands.js",
-    "add": "node deploy-commands.js"
-  },
-  "author": "Sir Lucian",
-  "license": "ISC",
-  "dependencies": {
-    "@twurple/api": "^7.0.2",
-    "@twurple/auth": "^7.0.2",
-    "@twurple/eventsub-ws": "^7.4.0",
-    "discord.js": "^14.27.0",
-    "dotenv": "^16.6.1",
-    "node-fetch": "^3.3.2"
-  },
-  "devDependencies": {
-    "globals": "^15.15.0"
-  }
+    "name": "luciabot",
+    "version": "2.0.14",
+    "description": "LuciaLatte, personal assistant on Discord",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "clear": "node delete-commands.js",
+        "add": "node deploy-commands.js"
+    },
+    "author": "Sir Lucian",
+    "license": "ISC",
+    "dependencies": {
+        "@twurple/api": "^7.0.10",
+        "@twurple/auth": "^7.0.10",
+        "@twurple/eventsub-ws": "^7.4.0",
+        "discord.js": "^14.29.0",
+        "dotenv": "^18.0.10"
+    },
+    "devDependencies": {
+        "globals": "^17.15.1"
+    }
 }
