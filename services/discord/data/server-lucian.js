@@ -99,7 +99,7 @@ const embedsRoles = [
         .setTitle("Ya~ho☆")
         .setDescription("Please Select Your Interests")
         .setFields(transformRolesToFields())
-        .setImage("https://files.lucian.solutions/files/posts/2025/2026-01-01-01-1.png")
+        .setImage("https://files.lucian.solutions/files/posts/2027/2027-01-01-01-1.png")
         .setAuthor({
             name: embeds.getEmbedsAuthor().name,
             iconURL: embeds.getEmbedsAuthor().iconURL,
