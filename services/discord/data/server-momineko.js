@@ -42,7 +42,7 @@ const embedsWelcome = [
         .setTitle("Ya~ho☆")
         .setDescription("It's Lucia! This is Momi's Motherbase!")
         .setImage(
-            "https://pbs.twimg.com/media/F_qPYXuacAAXjT3?format=jpg&name=large"
+            "https://lucian.solutions/assets/luciabot/momineko-welcome.jpg"
         )
         .setAuthor({
             name: embeds.getEmbedsAuthor().name,
